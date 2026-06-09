@@ -1,4 +1,4 @@
-# PR6-graphs
+# AlexBondarevPR6-graphs
 
 ## Задание 2
 Реализация графов:
